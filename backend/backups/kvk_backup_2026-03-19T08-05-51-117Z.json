@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "_id": "69bba78654e829619a10673d",
+      "username": "admin",
+      "password": "$2a$12$H9/xvawbYbswEht/9nE.iOS1ERe8jurDy8qbwC0DHBaveNWoPawF2",
+      "full_name": "System Administrator",
+      "role": "admin",
+      "department": "All Departments",
+      "is_active": true,
+      "last_login": "2026-03-19T08:00:49.001Z",
+      "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWJiYTc4NjU0ZTgyOTYxOWExMDY3M2QiLCJ0eXBlIjoicmVmcmVzaCIsImlhdCI6MTc3MzkwNzI0OSwiZXhwIjoxNzc0NTEyMDQ5fQ.0FDCmcZTpiW9UdLuwZOwPkPQ5m3OU0QibI1ur5Qv-Co",
+      "created_at": "2026-03-19T07:36:38.176Z",
+      "__v": 0
+    },
+    {
+      "_id": "69bba78654e829619a106740",
+      "username": "viewer",
+      "password": "$2a$12$R64owo96cnBruoQ6gBoegOm25ePqD/1TFzQc2u8sm0DqOumHmrBfS",
+      "full_name": "Field Viewer",
+      "role": "viewer",
+      "department": "Agronomy",
+      "is_active": true,
+      "last_login": null,
+      "refresh_token": null,
+      "created_at": "2026-03-19T07:36:38.913Z",
+      "__v": 0
+    }
+  ],
+  "departments": [
+    {
+      "_id": "69bba7852f7ffbe2b188e7d5",
+      "name": "Agricultural Extension",
+      "__v": 0,
+      "is_active": true
+    },
+    {
+      "_id": "69bba7852f7ffbe2b188e7d6",
+      "name": "Agronomy",
+      "__v": 0,
+      "is_active": true
+    },
+    {
+      "_id": "69bba7852f7ffbe2b188e7d7",
+      "name": "Horticulture",
+      "__v": 0,
+      "is_active": true
+    },
+    {
+      "_id": "69bba7852f7ffbe2b188e7d8",
+      "name": "Animal Husbandry",
+      "__v": 0,
+      "is_active": true
+    },
+    {
+      "_id": "69bba7852f7ffbe2b188e7d9",
+      "name": "Fisheries",
+      "__v": 0,
+      "is_active": true
+    },
+    {
+      "_id": "69bba7852f7ffbe2b188e7da",
+      "name": "Home Science",
+      "__v": 0,
+      "is_active": true
+    },
+    {
+      "_id": "69bba7852f7ffbe2b188e7db",
+      "name": "Plant Protection",
+      "__v": 0,
+      "is_active": true
+    }
+  ],
+  "farmer_records": [],
+  "activity_logs": [
+    {
+      "_id": "69bbad057c22e322da4e887c",
+      "user_id": "69bba78654e829619a10673d",
+      "action": "LOGIN",
+      "module": null,
+      "record_id": null,
+      "details": "User logged in",
+      "ip_address": "::1",
+      "created_at": "2026-03-19T08:00:05.981Z",
+      "__v": 0
+    },
+    {
+      "_id": "69bbad167c22e322da4e888a",
+      "user_id": "69bba78654e829619a10673d",
+      "action": "LOGOUT",
+      "module": null,
+      "record_id": null,
+      "details": "User logged out",
+      "ip_address": null,
+      "created_at": "2026-03-19T08:00:22.864Z",
+      "__v": 0
+    },
+    {
+      "_id": "69bbad317c22e322da4e888e",
+      "user_id": "69bba78654e829619a10673d",
+      "action": "LOGIN",
+      "module": null,
+      "record_id": null,
+      "details": "User logged in",
+      "ip_address": "::1",
+      "created_at": "2026-03-19T08:00:49.011Z",
+      "__v": 0
+    }
+  ]
+}
